@@ -1,0 +1,14 @@
+# Arquivos de dados e testes
+despesas.json
+Expense Control/.py
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Arquivos de configuração privada
+.env
